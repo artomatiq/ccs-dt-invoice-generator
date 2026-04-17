@@ -328,12 +328,12 @@
                     <div class="services">SERVICES</div>
                 </div>
                 <div class="logo">
-                    <img src="./assets/eternity.png" />
+                    <img src="https://ccs-ticket-app.s3.amazonaws.com/artifacts/eternity.png" />
                 </div>
                 <div class="invoice-summary">
                     <div class="invoice">INVOICE</div>
-                    <div class="invoice-number">26DT001</div>
-                    <div class="date">15 Apr, 2026</div>
+                    <div class="invoice-number">{{invoiceNumber}}</div>
+                    <div class="date">{{invoiceDate}}</div>
                 </div>
             </div>
         </div>
@@ -413,15 +413,7 @@
                 </thead>
 
                 <tbody>
-                    <tr>
-                        <td>04/15/2026</td>
-                        <td>145783</td>
-                        <td>Cardinal Engineering</td>
-                        <td>Pawcreek Town Homes</td>
-                        <td>$ 105</td>
-                        <td>7.75</td>
-                        <td>$ 1,345.00</td>
-                    </tr>
+                    {{rows}}
                     <!-- <tr>
                         <td>04/15/2026</td>
                         <td>145783</td>
@@ -455,8 +447,8 @@
                         <td class="total-customer"></td>
                         <td class="total-job"></td>
                         <td class="total-rate">Total:</td>
-                        <td class="total-hours">10.25</td>
-                        <td class="total-amount">$ 8,654.75</td>
+                        <td class="total-hours">{{totalHours}}</td>
+                        <td class="total-amount">{{totalAmount}}</td>
                     </tr>
                 </tbody>
             </table>
@@ -468,7 +460,7 @@
             <span class="name">Art Vardanyan</span>
             <span class="position">Executive Administrator</span>
             <div class="signature">
-                <img src="./assets//signature.png">
+                <img src="https://ccs-ticket-app.s3.amazonaws.com/artifacts/signature.png">
             </div>
         </div>
 
